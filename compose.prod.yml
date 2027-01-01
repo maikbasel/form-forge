@@ -44,7 +44,7 @@ services:
   createbuckets:
     # Pinned by digest (bucket-init helper). MinIO no longer publishes mc on
     # Docker Hub or quay.io; Chainguard -dev variant ships /bin/sh.
-    image: cgr.dev/chainguard/minio-client:latest-dev@sha256:ba4ced4e2873521c4207479389dedd4bb853bb8045eee79f053a1aeb477a796b
+    image: cgr.dev/chainguard/minio-client:latest-dev@sha256:190f13275750468ab7e1ece297e57cde080e4296e68f92537c9dcebd04224f88
     depends_on:
       rustfs:
         condition: service_healthy
